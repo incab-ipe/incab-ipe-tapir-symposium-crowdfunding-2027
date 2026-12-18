@@ -22,7 +22,7 @@ const teamImages = [
   "./assets/foto-5.jpg",
   "./assets/foto-6.png",
 ];
-
+ 
 const copy = {
   pt: {
     language: "EN",
