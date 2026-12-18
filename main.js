@@ -3,7 +3,7 @@ const PAYPAL_URL =
 const INCAB_URL =
   "https://www.instagram.com/incab.brasil/?hl=en";
 const SYMPOSIUM_URL = "https://tapirs.org/international-tapir-symposium/";
-const INSTAGRAM_VIDEO_URL = "https://www.instagram.com/reels/DhG0AoQS72_/";
+const INSTAGRAM_VIDEO_URL = "https://www.instagram.com/p/DgOIPW5h4lL/";
 const CAMPAIGN_TOTAL_BRL = 40000;
 const CAMPAIGN_TOTAL_USD = 6500;
 // Manually update both raised values in their respective currencies; no conversion is performed.
@@ -22,7 +22,7 @@ const teamImages = [
   "./assets/foto-5.jpg",
   "./assets/foto-6.png",
 ];
- 
+
 const copy = {
   pt: {
     language: "EN",
@@ -196,7 +196,11 @@ const safeStorage = {
     catch { /* The page still works when storage is unavailable (for example, file://). */ }
   },
 };
-let language = safeStorage.get("incab-language", "pt");
+const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
+let language =
+  requestedLanguage === "pt" || requestedLanguage === "en"
+    ? requestedLanguage
+    : safeStorage.get("incab-language", "pt");
 let activePanel = Math.min(3, Math.max(0, Number(safeStorage.get("incab-panel", "0")) || 0));
 const app = document.querySelector("#app");
 const paragraphs = (items, className = "", highlightIndex = -1) =>
