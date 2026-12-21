@@ -5,7 +5,7 @@ const PAYPAL_URLS = {
 const INCAB_URL =
   "https://www.instagram.com/incab.brasil/?hl=en";
 const SYMPOSIUM_URL = "https://tapirs.org/international-tapir-symposium/";
-const INSTAGRAM_VIDEO_URL = "https://www.instagram.com/reels/DhN21hHhwv3/";
+const INSTAGRAM_VIDEO_URL = "https://www.instagram.com/p/DhN21hHhwv3/";
 const CAMPAIGN_TOTAL_BRL = 40000;
 const CAMPAIGN_TOTAL_USD = 6500;
 // Manually update both raised values in their respective currencies; no conversion is performed.
