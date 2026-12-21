@@ -1,6 +1,6 @@
 const PAYPAL_URLS = {
-  en: "https://www.paypal.com/donate?token=P48nMqljaxQYEMYkVpB3hc6XufjGkRBKzFG8GAEXwhdlYBpcARbOCqFEN82hXiGwG2ox3fqp8w7-LKty&locale.x=en_BR",
-  pt: "https://www.paypal.com/donate?token=P48nMqljaxQYEMYkVpB3hc6XufjGkRBKzFG8GAEXwhdlYBpcARbOCqFEN82hXiGwG2ox3fqp8w7-LKty&locale.x=pt_BR",
+  en: "https://www.paypal.com/donate?hosted_button_id=UN9LHJQCT3PPA&locale.x=en_BR",
+  pt: "https://www.paypal.com/donate?hosted_button_id=UN9LHJQCT3PPA&locale.x=pt_BR",
 };
 const INCAB_URL =
   "https://www.instagram.com/incab.brasil/?hl=en";
