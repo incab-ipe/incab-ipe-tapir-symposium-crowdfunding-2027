@@ -75,6 +75,7 @@ const copy = {
     teamTag: "04 / A EQUIPE",
     teamVideoTag: "",
     teamVideoFallback: "Abrir vídeo no Instagram",
+    teamVideoDirect: "Se o vídeo não aparecer, assista diretamente no Instagram ↗",
     teamNames: [
       "Patrícia Medici",
       "Gabriela Medeiros de Pinho",
@@ -155,6 +156,7 @@ const copy = {
     teamTag: "04 / THE TEAM",
     teamVideoTag: "",
     teamVideoFallback: "Open video on Instagram",
+    teamVideoDirect: "If the video does not appear, watch it directly on Instagram ↗",
     teamNames: [
       "Patrícia Medici",
       "Gabriela Medeiros de Pinho",
@@ -272,7 +274,7 @@ function render() {
       <section class="panel-stage">
         <article id="panel-0" class="campaign-panel panel-light"><div class="panel-visual poster-visual"><img data-photo="panel-01-poster" src="${panelImages[0]}" alt="${t.posterAlt}" /></div><div class="panel-content"><p class="section-tag">${t.p1Tag}</p>${paragraphs(t.p1, "letter-paragraph")}<p class="letter-paragraph"><strong>${t.p1Highlight}</strong></p><a class="text-link" href="${SYMPOSIUM_URL}" target="_blank" rel="noreferrer">${t.p1Link} <span class="button-arrow" aria-hidden="true">&#8599;&#65038;</span></a></div><div class="panel-side-visual"><div class="pinned-photo"><img data-photo="panel-01-group-2024" src="./assets/tapir_simp_2024.jpeg" alt="${t.symposiumPhotoCaption}" /><p class="pinned-caption">${t.symposiumPhotoCaption}</p></div></div></article>
         <article id="panel-1" class="campaign-panel panel-green"><div class="panel-visual photo-visual"><img data-photo="panel-02-image" src="${panelImages[1]}" alt="${t.imageAlt}" /></div><div class="panel-content"><p class="section-tag">${t.p2Tag}</p>${paragraphs(t.p2, "letter-paragraph")}<a class="text-link" href="${INCAB_URL}" target="_blank" rel="noreferrer">${t.p2Link} <span class="button-arrow" aria-hidden="true">&#8599;&#65038;</span></a></div></article>
-        <article id="panel-2" class="campaign-panel panel-lime"><div class="panel-visual photo-visual"><img data-photo="panel-03-image" src="${panelImages[2]}" alt="${t.imageAlt}" /></div><div class="panel-content"><div class="campaign-copy"><p class="section-tag">${t.p3Tag}</p>${paragraphs(t.p3, "letter-paragraph", 1)}</div><div class="team-video">${t.teamVideoTag ? `<p class="team-video-tag">${t.teamVideoTag}</p>` : ""}<div class="team-video-frame"><blockquote class="instagram-media" data-instgrm-permalink="${INSTAGRAM_VIDEO_URL}" data-instgrm-version="14"><a href="${INSTAGRAM_VIDEO_URL}" target="_blank" rel="noreferrer">${t.teamVideoFallback}</a></blockquote></div></div><div class="goal-grid"><div><span>${t.total}</span><strong data-campaign-amount="total">${t.totalValue}</strong></div><div><span>${t.covered}</span><strong data-campaign-amount="raised">${t.coveredValue}</strong></div><div><span>${t.needed}</span><strong data-campaign-amount="needed">${t.neededValue}</strong></div></div><a class="support-button dark-button paypal-pulse" href="${paypalUrl}" target="_blank" rel="noreferrer">${t.p3Button}<span class="button-arrow" aria-hidden="true">&#8599;&#65038;</span></a></div></article>
+        <article id="panel-2" class="campaign-panel panel-lime"><div class="panel-visual photo-visual"><img data-photo="panel-03-image" src="${panelImages[2]}" alt="${t.imageAlt}" /></div><div class="panel-content"><div class="campaign-copy"><p class="section-tag">${t.p3Tag}</p>${paragraphs(t.p3, "letter-paragraph", 1)}</div><div class="team-video">${t.teamVideoTag ? `<p class="team-video-tag">${t.teamVideoTag}</p>` : ""}<div class="team-video-frame"><blockquote class="instagram-media" data-instgrm-permalink="${INSTAGRAM_VIDEO_URL}" data-instgrm-version="14"><a href="${INSTAGRAM_VIDEO_URL}" target="_blank" rel="noreferrer">${t.teamVideoFallback}</a></blockquote><a class="instagram-direct-link" href="${INSTAGRAM_VIDEO_URL}" target="_blank" rel="noopener noreferrer">${t.teamVideoDirect}</a></div></div><div class="goal-grid"><div><span>${t.total}</span><strong data-campaign-amount="total">${t.totalValue}</strong></div><div><span>${t.covered}</span><strong data-campaign-amount="raised">${t.coveredValue}</strong></div><div><span>${t.needed}</span><strong data-campaign-amount="needed">${t.neededValue}</strong></div></div><a class="support-button dark-button paypal-pulse" href="${paypalUrl}" target="_blank" rel="noreferrer">${t.p3Button}<span class="button-arrow" aria-hidden="true">&#8599;&#65038;</span></a></div></article>
         <article id="panel-3" class="team-panel"><div class="team-panel-header"><div><p class="section-tag">${t.teamTag}</p></div></div><div class="team-grid">${teamCards}</div></article>
       </section>
       <footer class="footer"><span>${t.footer}</span><a href="#top">${t.back}</a></footer>

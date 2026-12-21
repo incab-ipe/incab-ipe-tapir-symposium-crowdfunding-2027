@@ -768,6 +768,16 @@ h2 i {
   width: 100% !important;
   min-width: 0 !important;
 }
+.instagram-direct-link {
+  display: inline-block;
+  margin-top: 0.55rem;
+  color: var(--forest);
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
 .panel-lime .team-video {
   width: 100%;
   grid-column: 2;
