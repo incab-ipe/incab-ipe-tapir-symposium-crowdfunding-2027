@@ -1,11 +1,11 @@
 const PAYPAL_URLS = {
-  en: "https://www.paypal.com/donate?token=tdQFXE1eNE88E0ezfNpnnl95FwCGE_49UbL_eVoVl9KWhNBVCASd7aT9OY5Tm-9tCQ3oPeUXMmvsBaJ8&locale.x=en_BR",
-  pt: "https://www.paypal.com/donate?token=tdQFXE1eNE88E0ezfNpnnl95FwCGE_49UbL_eVoVl9KWhNBVCASd7aT9OY5Tm-9tCQ3oPeUXMmvsBaJ8&locale.x=pt_BR",
+  en: "https://www.paypal.com/donate?token=P48nMqljaxQYEMYkVpB3hc6XufjGkRBKzFG8GAEXwhdlYBpcARbOCqFEN82hXiGwG2ox3fqp8w7-LKty&locale.x=en_BR",
+  pt: "https://www.paypal.com/donate?token=P48nMqljaxQYEMYkVpB3hc6XufjGkRBKzFG8GAEXwhdlYBpcARbOCqFEN82hXiGwG2ox3fqp8w7-LKty&locale.x=pt_BR",
 };
 const INCAB_URL =
   "https://www.instagram.com/incab.brasil/?hl=en";
 const SYMPOSIUM_URL = "https://tapirs.org/international-tapir-symposium/";
-const INSTAGRAM_VIDEO_URL = "https://www.instagram.com/p/DgOIPW5h4lL/";
+const INSTAGRAM_VIDEO_URL = "https://www.instagram.com/reels/DhN21hHhwv3/";
 const CAMPAIGN_TOTAL_BRL = 40000;
 const CAMPAIGN_TOTAL_USD = 6500;
 // Manually update both raised values in their respective currencies; no conversion is performed.
